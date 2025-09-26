@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+
+html,
+body{
+  scroll-behavior: smooth;
+  scroll-padding-top:100px ;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: white;
+}
+
+.container{
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.animate-marquee{
+  animation: marquee 10s linear infinite;
+}
+
+@keyframes marquee {
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(-50%);
+  }
+}
+
+
+
+@media (max-width:500px) {
+  ::-webkit-scrollbar{
+    width: 0;
+  }
+}
+/* subscibe section */
+.clip-path-slant{
+  clip-path: polygon(20% 0, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* subscibe discover btn */
+@media (min-width:940px) {
+  .sub{
+    flex-direction: row;
+  }
+}
+
+
+.loader-box{
+  width: 100%;
+  height: 100vh;
+  background: #c322bb;
+  background-image: linear-gradient(to right bottom, #e9b8e5, #e8c2f1, #ebd8f9, #f2ecfe, #ffffff);
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 999999999;
+  display: block;
+}
+
+.loader-img{
+  width: 100%;
+  height: 100%;
+position: relative;
+
+}
+
+.loader-img img{
+width: 150px;
+height: 150px;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+}
